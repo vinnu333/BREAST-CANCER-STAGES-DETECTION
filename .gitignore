@@ -1,4 +1,96 @@
+# =========================
+# Python & ML Project Ignore Rules
+# =========================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Logs and debugging
+*.log
+*.out
+*.err
+logs/
+*.json
+
+# Datasets and large data files
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+
+# Model weights / ML artifacts
 *.h5
+*.hdf5
+*.pkl
+*.joblib
+*.ckpt
+*.tflite
+*.pt
+*.pth
+*.onnx
+
+# Zipped / archived files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Image and dataset folders
+/dataset/
+/datasets/
+/data/
+/images/
 /breast cancer images/
-*.h5
-*.h5
+
+# TensorBoard and training outputs
+runs/
+events.out.tfevents.*
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary or cache files
+*.tmp
+*.bak
+*.cache
+.cache/
+__MACOSX/
+
+# Node / Web related (if using React frontend)
+node_modules/
+package-lock.json
+yarn.lock
+
+# Git LFS placeholder files
+*.lfs
